@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Why Do Democracies Survive?</title>
+  <style>
+    :root { --text:#111827; --muted:#6b7280; --line:#e5e7eb; --card:#fff; --accent:#b91c1c; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:#fff; color:var(--text); font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+    main { max-width:760px; margin:0 auto; padding:56px 20px 72px; }
+    h1,h2,h3 { margin:0; text-wrap:balance; }
+    h1 { font:700 clamp(2.4rem,6vw,4.4rem)/1.02 Georgia,"Times New Roman",serif; }
+    h2 { font-size:1rem; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin-bottom:16px; }
+    p,li { text-wrap:pretty; }
+    .hero { padding-bottom:40px; border-bottom:1px solid var(--line); }
+    .sub { max-width:620px; margin:18px 0 14px; font-size:1.15rem; color:#374151; }
+    .author { color:var(--muted); font-weight:600; }
+    section { padding-top:38px; }
+    .video {
+      aspect-ratio:16/9; display:grid; place-items:center; border:1px solid var(--line); border-radius:18px;
+      background:#f9fafb; box-shadow:0 10px 30px rgba(17,24,39,.06); text-align:center; padding:24px;
+    }
+    .play {
+      width:68px; height:48px; border-radius:14px; background:#ef4444; position:relative; margin:0 auto 16px;
+      box-shadow:0 10px 24px rgba(239,68,68,.18);
+    }
+    .play::after {
+      content:""; position:absolute; left:27px; top:14px; border-style:solid; border-width:10px 0 10px 16px;
+      border-color:transparent transparent transparent #fff;
+    }
+    .video p { margin:0; color:#4b5563; }
+    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card {
+      background:var(--card); border:1px solid #f1f5f9; border-radius:18px; padding:22px;
+      box-shadow:0 10px 24px rgba(17,24,39,.06);
+    }
+    .card h3 { font-size:1.05rem; margin-bottom:10px; }
+    .card p { margin:0; color:#4b5563; }
+    ul { margin:0; padding-left:20px; color:#374151; }
+    li + li { margin-top:10px; }
+    @media (max-width:720px) {
+      main { padding:40px 18px 56px; }
+      .grid { grid-template-columns:1fr; }
+      .sub { font-size:1.05rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <h1>Why Do Democracies Survive?</h1>
+      <p class="sub">A 2-minute explainer of the political conditions that help democracies endure.</p>
+      <p class="author">By Rohan Malhotra</p>
+    </section>
+
+    <section>
+      <h2>Video</h2>
+      <div class="video" aria-label="YouTube video placeholder">
+        <div>
+          <div class="play" aria-hidden="true"></div>
+          <p><strong>2-minute YouTube explainer placeholder</strong><br />Embed your short video here to pair the article with a quick visual summary.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Explanation</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Key Idea</h3>
+          <p>Democracies are more likely to survive when institutions are strong. Courts, elections, legislatures, and a free press create rules that make it harder for any one leader to take total control.</p>
+        </article>
+        <article class="card">
+          <h3>Example Country</h3>
+          <p>South Korea shows how democratic endurance can grow over time. After authoritarian rule, competitive elections and stronger public institutions helped turn democracy into the expected political norm.</p>
+        </article>
+        <article class="card">
+          <h3>Why It Matters</h3>
+          <p>Stable democracies give citizens more predictable rights, peaceful transfers of power, and better ways to hold leaders accountable when policies fail or corruption spreads.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Sources</h2>
+      <ul>
+        <li>Clark, Golder &amp; Golder - <em>Foundations of Comparative Politics</em></li>
+        <li>Diamond (1992) <em>Economic Development and Democracy</em></li>
+        <li>Bueno de Mesquita &amp; Downs (2005)</li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
