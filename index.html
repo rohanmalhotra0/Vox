@@ -41,32 +41,16 @@
 
     .video {
       aspect-ratio: 16/9;
-      display: grid;
-      place-items: center;
-      border: 1px solid var(--line);
       border-radius: 18px;
-      background: #f9fafb;
+      overflow: hidden;
       box-shadow: 0 10px 30px rgba(17,24,39,.06);
-      text-align: center;
-      padding: 24px;
     }
-    .play {
-      width: 68px; height: 48px;
-      border-radius: 14px;
-      background: #ef4444;
-      position: relative;
-      margin: 0 auto 16px;
-      box-shadow: 0 10px 24px rgba(239,68,68,.18);
+    .video iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
     }
-    .play::after {
-      content: "";
-      position: absolute;
-      left: 27px; top: 14px;
-      border-style: solid;
-      border-width: 10px 0 10px 16px;
-      border-color: transparent transparent transparent #fff;
-    }
-    .video p { margin: 0; color: #4b5563; }
 
     .grid {
       display: grid;
@@ -108,11 +92,13 @@
 
     <section>
       <h2>Video</h2>
-      <div class="video" aria-label="YouTube video placeholder">
-        <div>
-          <div class="play" aria-hidden="true"></div>
-          <p><strong>2-minute explainer</strong><br />Embed your short video here.</p>
-        </div>
+      <div class="video">
+        <iframe
+          src="https://www.youtube.com/embed/Andw1dpwgUg"
+          title="Why Do Democracies Survive?"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen>
+        </iframe>
       </div>
     </section>
 
